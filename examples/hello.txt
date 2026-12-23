@@ -1,0 +1,8 @@
+title: your-project
+$ pip install your-project
++ installed in 2 seconds
+$ your-project --fix src/
+src/app.py      3 problems fixed
+src/users.py    nothing to do
+! src/old.py      can't be read
+# that's all: no settings, no account

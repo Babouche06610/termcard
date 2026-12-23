@@ -1,0 +1,5 @@
+title: this output is real
+theme: dark
+$ python3 -c "print(sum(range(101)))"
+$ printf 'pear\napple\nfig\n' | sort
+# run with: python termcard.py real.txt --run

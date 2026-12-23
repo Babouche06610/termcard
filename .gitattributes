@@ -1,0 +1,3 @@
+# The cards are compared byte by byte
+*.txt text eol=lf
+*.svg text eol=lf
